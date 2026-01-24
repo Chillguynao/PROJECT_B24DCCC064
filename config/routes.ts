@@ -42,6 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	{
+		path: '/san-pham',
+		name: 'Quản lý sản phẩm',
+		icon: 'ShoppingOutlined',
+		component: './SanPham',
+	},
 
 	// DANH MUC HE THONG
 	// {
