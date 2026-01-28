@@ -1,20 +1,27 @@
-import { Card } from 'antd';
+import { Tabs, Card } from 'antd';
 import './components/style.less';
 import { unitName } from '@/services/base/constant';
 import { useModel } from 'umi';
+import Dashboard from '../Dashboard';
+import SanPham from '../SanPham';
+import DonHang from '../DonHang';
 
 const TrangChu = () => {
 	const { data } = useModel('randomuser');
 
 	return (
 		<Card bodyStyle={{ height: '100%' }}>
-			<div className='home-welcome'>
-				<div>
-					<b>{data.length} users</b>
-				</div>
-				<h1 className='title'>THỰC HÀNH LẬP TRÌNH WEB</h1>
-				<h2 className='sub-title'>{unitName.toUpperCase()}</h2>
-			</div>
+			<Tabs defaultActiveKey="1" style={{ marginBottom: 24 }}>
+				<Tabs.TabPane tab="Bảng điều khiển" key="1">
+					<Dashboard />
+				</Tabs.TabPane>
+				<Tabs.TabPane tab="Quản lý sản phẩm" key="2">
+					<SanPham />
+				</Tabs.TabPane>
+				<Tabs.TabPane tab="Quản lý đơn hàng" key="3">
+					<DonHang />
+				</Tabs.TabPane>
+			</Tabs>
 		</Card>
 	);
 };

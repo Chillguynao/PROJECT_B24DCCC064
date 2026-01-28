@@ -43,10 +43,18 @@
 		component: './TodoList',
 	},
 	{
+	
 		path: '/san-pham',
 		name: 'Quản lý sản phẩm',
 		icon: 'ShoppingOutlined',
 		component: './SanPham',
+	},
+
+	{
+		path:'/don-hang',
+		name:'BT02',
+		icon: 'hubspotOutlined',
+		component:'./DonHang',
 	},
 
 	// DANH MUC HE THONG
