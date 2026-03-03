@@ -1,0 +1,87 @@
+.gameContainer {
+    padding: 40px 20px;
+    background: white;
+}
+
+.gameBox {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+
+    h1 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 10px;
+    }
+
+    > p {
+        text-align: center;
+        color: #666;
+        margin-bottom: 20px;
+    }
+}
+
+.stats {
+    margin-bottom: 15px;
+    text-align: center;
+
+    p {
+        margin: 0;
+        color: #333;
+    }
+}
+
+.message {
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+
+    p {
+        margin: 0;
+        color: #333;
+    }
+}
+
+.inputGroup {
+    margin-bottom: 15px;
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    box-sizing: border-box;
+
+    &:focus {
+        outline: none;
+        border-color: #999;
+    }
+
+    &:disabled {
+        background-color: #f9f9f9;
+    }
+}
+
+.buttonGroup {
+    display: flex;
+    gap: 10px;
+
+    :global(.ant-btn) {
+        flex: 1;
+        height: 36px;
+        font-size: 14px;
+        border: none;
+
+        &:first-child {
+            background: #ff4d4f;
+            color: white;
+            border-color: #ff4d4f;
+
+            &:hover:not(:disabled) {
+                background: #ff7875;
+                border-color: #ff7875;
+            }
+        }
+    }
+}

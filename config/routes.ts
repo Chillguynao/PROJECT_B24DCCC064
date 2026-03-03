@@ -1,4 +1,6 @@
-﻿export default [
+﻿import component from "@/locales/en-US/component";
+
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -48,6 +50,18 @@
 		name: 'Quản lý sản phẩm',
 		icon: 'ShoppingOutlined',
 		component: './SanPham',
+	},
+
+	{
+		path: '/game',
+		name: 'Game',
+		component: './Game',
+	},
+
+	{
+        path: '/quan-ly-mon-hoc',
+		name: 'Quản lý môn học',
+		component: './Quanlymonhoc',
 	},
 
 	{

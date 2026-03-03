@@ -1,0 +1,119 @@
+.qlmh-container {
+  padding: 20px;
+  background: white;
+  min-height: 100vh;
+
+  h1 {
+    margin-bottom: 10px;
+  }
+
+  .month-label {
+    color: #666;
+    margin-bottom: 20px;
+  }
+}
+
+.section {
+  margin-bottom: 30px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+
+  h2 {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+}
+
+.subject-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+
+  .subject-item {
+    padding: 10px;
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .subject-name {
+      font-weight: bold;
+    }
+
+    .subject-actions {
+      display: flex;
+      gap: 5px;
+    }
+  }
+}
+
+.session-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+
+  .session-item {
+    padding: 10px;
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    background: #fafafa;
+
+    .session-header {
+      margin-bottom: 8px;
+    }
+
+    .session-actions {
+      margin-top: 10px;
+      display: flex;
+      gap: 5px;
+    }
+  }
+}
+
+.total-time {
+  margin-top: 15px;
+  padding: 10px;
+  background: #f0f0f0;
+}
+
+.goal-section {
+  .goal-item {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .goal-input {
+      width: 100px;
+    }
+  }
+
+  .total-goal {
+    font-weight: bold;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+  }
+}
+
+.total-progress {
+  padding: 10px;
+  background: #f0f0f0;
+  margin-top: 15px;
+}
+
+.modal-field {
+  margin-bottom: 15px;
+
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+}
+
+:global(.ant-btn) {
+  border-radius: 4px;
+}
