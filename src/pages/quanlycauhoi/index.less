@@ -1,0 +1,323 @@
+
+@primary-blue: #ff183e;
+@bg-light: #f0f2f5;
+@border-color: #e8e8e8;
+@text-main: #262626;
+@success-green: #52c41a;
+
+@easy: #52c41a;
+@medium: #faad14;
+@hard: #f5222d;
+@very-hard: #722ed1;
+
+.admin-container {
+  background-color: @bg-light;
+  min-height: 100vh;
+  padding-bottom: 50px;
+
+  .header {
+    background: #fff;
+    padding: 20px 50px;
+    border-bottom: 1px solid @border-color;
+    margin-bottom: 24px;
+    h1 { margin: 0; color: @primary-blue; }
+    p { margin: 5px 0 0; color: #8c8c8c; }
+  }
+
+  .tabs {
+    background: #fff;
+    border-bottom: 1px solid @border-color;
+    padding: 0 50px;
+    margin-bottom: 24px;
+
+    button {
+      background: none;
+      border: none;
+      padding: 12px 24px;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.3s;
+
+      &.active {
+        color: @primary-blue;
+        border-bottom-color: @primary-blue;
+      }
+
+      &:hover {
+        background: @bg-light;
+      }
+    }
+  }
+
+  .alert-error {
+    background: #fff1f0;
+    border: 1px solid #ffa39e;
+    padding: 10px 20px;
+    color: @hard;
+    border-radius: 4px;
+    margin: 0 50px 20px;
+  }
+
+  .alert-success {
+    background: #f6ffed;
+    border: 1px solid #b7eb8f;
+    padding: 10px 20px;
+    color: @success-green;
+    border-radius: 4px;
+    margin: 0 50px 20px;
+  }
+
+  .main-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    padding: 0 50px;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+
+    h2, h3 { margin-top: 0; color: @text-main; }
+  }
+
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+    h2 { margin: 0; }
+  }
+
+  .sidebar {
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: 1px solid @border-color;
+      border-radius: 4px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      li { padding: 8px 0; border-bottom: 1px solid #f5f5f5; font-size: 14px; }
+    }
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    th { background: #fafafa; padding: 12px; border-bottom: 2px solid @border-color; text-align: left; }
+    td { padding: 12px; border-bottom: 1px solid @border-color; }
+  }
+
+  .tag {
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #fff;
+    &.Dễ { background: @easy; }
+    &.Trung { background: @medium; }
+    &.Khó { background: @hard; }
+    &.Rất { background: @very-hard; }
+  }
+
+  .btn-primary {
+    background: @primary-blue;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    &:hover { opacity: 0.8; }
+  }
+
+  .btn-outline {
+    background: none;
+    color: @primary-blue;
+    border: 1px solid @primary-blue;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    &:hover { background: @primary-blue; color: white; }
+  }
+
+  .btn-danger {
+    background: @hard;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    &:hover { opacity: 0.8; }
+  }
+
+  .modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+
+    .modal-content {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      width: 500px;
+      max-width: 90vw;
+      max-height: 90vh;
+      overflow-y: auto;
+
+      h3 { margin-top: 0; color: @text-main; }
+
+      input, select, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 12px;
+        border: 1px solid @border-color;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+
+      textarea {
+        resize: vertical;
+        min-height: 80px;
+      }
+
+      .requirement-row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 8px;
+
+        select, input {
+          flex: 1;
+          margin: 0;
+        }
+
+        button {
+          background: @hard;
+          color: white;
+          border: none;
+          padding: 4px 8px;
+          border-radius: 4px;
+          cursor: pointer;
+        }
+      }
+
+      .modal-actions {
+        display: flex;
+        gap: 10px;
+        justify-content: flex-end;
+        margin-top: 20px;
+
+        button {
+          padding: 8px 16px;
+          border-radius: 4px;
+          cursor: pointer;
+
+          &:first-child {
+            background: @primary-blue;
+            color: white;
+            border: none;
+          }
+
+          &:last-child {
+            background: none;
+            color: #666;
+            border: 1px solid @border-color;
+          }
+        }
+      }
+    }
+  }
+
+  .block-list {
+    list-style: none;
+    padding: 0;
+
+    li {
+      padding: 12px;
+      border: 1px solid @border-color;
+      border-radius: 4px;
+      margin-bottom: 8px;
+      background: #fafafa;
+    }
+  }
+
+  .structure-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 16px;
+
+    .structure-item {
+      border: 1px solid @border-color;
+      padding: 15px;
+      border-radius: 6px;
+      transition: 0.3s;
+
+      &:hover {
+        border-color: @primary-blue;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+
+      h4 { margin: 0 0 10px; }
+      p { margin: 5px 0; color: #555; font-size: 14px; }
+
+      .structure-actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 12px;
+
+        button {
+          flex: 1;
+          font-size: 12px;
+          padding: 6px 8px;
+        }
+      }
+    }
+  }
+
+  .exam-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+
+    .exam-item {
+      border: 1px solid @border-color;
+      padding: 15px;
+      border-radius: 6px;
+      transition: 0.3s;
+
+      &:hover {
+        border-color: @primary-blue;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+
+      h4 { margin: 0 0 10px; }
+      p { color: #555; }
+      small { color: #999; display: block; margin-bottom: 8px; }
+
+      .structure-actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 12px;
+
+        button {
+          flex: 1;
+          font-size: 12px;
+          padding: 6px 8px;
+        }
+      }
+    }
+  }
+}

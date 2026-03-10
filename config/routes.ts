@@ -65,6 +65,18 @@ export default [
 	},
 
 	{
+		path: '/oan-tu-ti',
+		name: 'Oẳn tù tì',
+		component: './oantuti',
+	},
+
+	{
+		path: '/quan-ly-cau-hoi',
+		name: 'Quản lý câu hỏi',
+		component: './quanlycauhoi',
+	},
+
+	{
 		path:'/don-hang',
 		name:'BT02',
 		icon: 'hubspotOutlined',

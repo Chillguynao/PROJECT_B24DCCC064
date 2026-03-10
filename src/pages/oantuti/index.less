@@ -1,0 +1,181 @@
+@color-win: #4CAF50;
+@color-lose: #f44336;
+@color-draw: #9E9E9E;
+@primary-bg: #ffffff;
+@button-bg: #f32148;
+@button-hover: #d21932;
+@border-color: #e0e0e0;
+
+.game-container {
+  padding: 30px 20px;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+  background: @primary-bg;
+  border: 1px solid @border-color;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  h1 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2em;
+    font-weight: bold;
+  }
+
+  .choice-buttons {
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+
+    button {
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      border: 2px solid @button-bg;
+      border-radius: 6px;
+      background-color: @button-bg;
+      color: white;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: @button-hover;
+        border-color: @button-hover;
+      }
+
+      &:active {
+        background-color: @button-hover;
+      }
+    }
+  }
+
+  .result-box {
+    padding: 20px;
+    border: 1px solid @border-color;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    margin-bottom: 30px;
+
+    p {
+      font-size: 16px;
+      margin: 8px 0;
+      color: #555;
+    }
+
+    .status-text {
+      font-size: 20px;
+      margin-top: 15px;
+      font-weight: bold;
+
+      &.thắng {
+        color: @color-win;
+      }
+
+      &.thua {
+        color: @color-lose;
+      }
+
+      &.hòa {
+        color: @color-draw;
+      }
+    }
+  }
+
+  .history-section {
+    text-align: left;
+    border-top: 1px solid @border-color;
+    padding-top: 20px;
+
+    h3 {
+      color: #333;
+      font-size: 1.2em;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .history-list {
+      list-style: none;
+      padding: 0;
+      max-height: 250px;
+      overflow-y: auto;
+      border: 1px solid @border-color;
+      border-radius: 4px;
+
+      li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+        border-bottom: 1px solid #f0f0f0;
+
+        &:last-child {
+          border-bottom: none;
+        }
+
+        span:first-child {
+          font-weight: normal;
+          color: #666;
+        }
+
+        .result-tag {
+          font-weight: bold;
+          padding: 4px 8px;
+          border-radius: 4px;
+          font-size: 12px;
+
+          &.thắng {
+            background-color: @color-win;
+            color: white;
+          }
+
+          &.thua {
+            background-color: @color-lose;
+            color: white;
+          }
+
+          &.hòa {
+            background-color: @color-draw;
+            color: white;
+          }
+        }
+      }
+
+      p {
+        text-align: center;
+        color: #999;
+        font-style: italic;
+        padding: 20px;
+        margin: 0;
+      }
+    }
+  }
+
+  // Responsive cho mobile
+  @media (max-width: 480px) {
+    padding: 20px 15px;
+
+    h1 {
+      font-size: 1.5em;
+    }
+
+    .choice-buttons {
+      flex-direction: column;
+      align-items: center;
+
+      button {
+        width: 180px;
+        margin-bottom: 8px;
+      }
+    }
+
+    .history-section .history-list li {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+  }
+}
