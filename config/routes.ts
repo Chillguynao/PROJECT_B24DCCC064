@@ -83,6 +83,14 @@ export default [
 		component:'./DonHang',
 	},
 
+	{
+		path:'/lich-hen',
+		name:'Đặt lịch hẹn',
+		component:'./LichHen',
+
+	},
+
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
