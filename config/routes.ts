@@ -79,7 +79,7 @@ export default [
 	{
 		path:'/don-hang',
 		name:'BT02',
-		icon: 'hubspotOutlined',
+		icon: 'SketchOutlined',
 		component:'./DonHang',
 	},
 
@@ -87,6 +87,14 @@ export default [
 		path:'/lich-hen',
 		name:'Đặt lịch hẹn',
 		component:'./LichHen',
+
+	},
+
+	{
+		path:'/van-bang',
+		name:'Văn bằng',
+		icon: 'BoldOutlined',
+		component:'./VanBang',
 
 	},
 
