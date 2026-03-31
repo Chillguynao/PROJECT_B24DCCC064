@@ -16,7 +16,6 @@ const { Title, Text } = Typography;
 const { Option } = Select;
 
 const DiplomaManagement: React.FC = () => {
-  
   const [books, setBooks] = useState<any[]>(() => {
     const saved = localStorage.getItem('vb_books');
     return saved ? JSON.parse(saved) : [];

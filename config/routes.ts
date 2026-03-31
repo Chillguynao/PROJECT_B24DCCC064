@@ -1,6 +1,4 @@
-﻿import component from "@/locales/en-US/component";
-
-export default [
+﻿export default [
 	{
 		path: '/user',
 		layout: false,
@@ -83,6 +81,11 @@ export default [
 		component:'./DonHang',
 	},
 
+	// DANH MUC HE THONG
+	// {
+	// 	name: 'DanhMuSketchOutlined '/danh-muc',
+	// 	icon: 'copy',
+
 	{
 		path:'/lich-hen',
 		name:'Đặt lịch hẹn',
@@ -98,12 +101,14 @@ export default [
 
 	},
 
+	{
+		path:'/cau-lac-bo',
+		name:'Câu lạc bộ',
+		icon: 'StarOutlined',
+		component:'./CauLacBo',
 
-	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
+	},
+
 	// 	routes: [
 	// 		{
 	// 			name: 'ChucVu',
