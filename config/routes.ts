@@ -80,6 +80,11 @@
 		icon: 'SketchOutlined',
 		component:'./DonHang',
 	},
+	{
+		path:'/du-lich',
+		name:'Du Lịch',
+		component:'./DuLich',
+	},
 
 	// DANH MUC HE THONG
 	// {
