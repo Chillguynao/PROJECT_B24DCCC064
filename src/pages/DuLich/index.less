@@ -78,12 +78,77 @@
   
   .ant-table {
     font-size: 13px;
+
+    @media (max-width: 768px) {
+      font-size: 11px;
+    }
+  }
+
+  .ant-table-thead > tr > th {
+    @media (max-width: 768px) {
+      padding: 8px 4px;
+      font-size: 11px;
+    }
+  }
+
+  .ant-table-tbody > tr > td {
+    @media (max-width: 768px) {
+      padding: 8px 4px;
+    }
   }
 }
 
-
+// Responsive cho các thành phần khác
 @media (max-width: 768px) {
   .ant-menu-title-content {
     display: none;
+  }
+
+  .ant-tabs-tab {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .ant-card {
+    margin-bottom: 16px;
+  }
+
+  .ant-btn {
+    font-size: 12px;
+    padding: 4px 12px;
+  }
+
+  .ant-input, .ant-select-selector, .ant-input-number {
+    font-size: 14px;
+  }
+
+  .destination-card .ant-card-cover img {
+    height: 120px;
+  }
+
+  .destination-card .ant-card-body {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .travel-app-container .app-header {
+    padding: 0 12px;
+
+    .logo {
+      font-size: 16px;
+    }
+  }
+
+  .main-content {
+    padding: 12px 8px;
+  }
+
+  .ant-title {
+    font-size: 16px !important;
+  }
+
+  .ant-tabs-content-holder {
+    padding: 8px 0;
   }
 }
