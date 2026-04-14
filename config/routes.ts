@@ -114,6 +114,13 @@
 
 	},
 
+	{
+		path:'/hoc-online',
+		name:'Học online',
+		icon: 'VideoCameraOutlined',
+		component:'./HocOnline',
+	},
+
 	// 	routes: [
 	// 		{
 	// 			name: 'ChucVu',
