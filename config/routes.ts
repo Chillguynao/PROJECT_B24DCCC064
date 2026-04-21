@@ -120,6 +120,11 @@
 		icon: 'VideoCameraOutlined',
 		component:'./HocOnline',
 	},
+	{
+        path: '/blog-ca-nhan',
+		name: 'Blog cá nhân',
+		component: './Blogcanhan',
+	},
 
 	// 	routes: [
 	// 		{
