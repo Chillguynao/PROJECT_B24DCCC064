@@ -1,0 +1,46 @@
+.fitness-container {
+  padding: 24px;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+
+  // Dashboard Cards
+  .stat-card {
+    border-radius: 8px;
+    .ant-card-body { padding: 20px; }
+    .stat-value { font-size: 28px; font-weight: bold; display: block; }
+    .stat-title { color: #8c8c8c; font-size: 14px; }
+  }
+
+  // Chart & Timeline Section
+  .dashboard-section {
+    margin-top: 24px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  // Exercise & Goal Cards
+  .exercise-card, .goal-card {
+    height: 100%;
+    border-radius: 12px;
+    transition: all 0.3s;
+    &:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+  }
+
+  .bmi-tag {
+    width: 100px;
+    text-align: center;
+    font-weight: bold;
+  }
+
+  .progress-section {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #f0f0f0;
+  }
+}
+
+// Giúp giao diện Mobile mượt hơn
+@media (max-width: 768px) {
+  .fitness-container { padding: 12px; }
+}

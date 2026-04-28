@@ -126,6 +126,13 @@
 		component: './Blogcanhan',
 	},
 
+	{
+		path:'/theo-doi-suc-khoe',
+		name:'Theo dõi sức khỏe',
+		icon: 'HeartOutlined',
+		component:'./TheoDoiSucKhoe',
+	},
+
 	// 	routes: [
 	// 		{
 	// 			name: 'ChucVu',
