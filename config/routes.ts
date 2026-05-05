@@ -132,6 +132,12 @@
 		icon: 'HeartOutlined',
 		component:'./TheoDoiSucKhoe',
 	},
+	{
+		path:'/theo-doi-cong-viec',
+		name:'Theo dõi công việc',
+		icon: 'CheckOutlined',
+		component:'./TheoDoiCongViec',
+	},
 
 	// 	routes: [
 	// 		{
